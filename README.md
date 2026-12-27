@@ -1,36 +1,11 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Hlww!!
+So here is my another project.
+Mainly this project is based on the chatbot reading the file uploaded to it. So, after uploading you can ask question related to the document (could be pdf, doc, pptx or xl) and it will answer. 
+Though, there could be some problems arise regarding problems with reading the files or other but as far as i tested, it runs smoothly.
+Btw, fair warning, the first prompt you give will be slower to reply.
 
-## Getting Started
+Anyways, heres how you can use it-
+Its very simple, just create your gemini api code, copy and paste it above the chatbox, upload your file and start chatting right away!
+<img width="851" height="515" alt="image" src="https://github.com/user-attachments/assets/26c13a4e-27ed-43fe-9667-3a57f5c784ac" />
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Thankyou for visiting and testing ;)
